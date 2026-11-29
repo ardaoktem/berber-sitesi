@@ -1,0 +1,29 @@
+{
+  "_aciklama": [
+    "Anahtar: kaynak/ altındaki dosya yolu. Değer: bir çıktı ya da çıktı listesi.",
+    "ad   : public/assets/img/ altına yazılacak yol, uzantısız. Sonuna -640 / -1280 eklenir.",
+    "kirp : (opsiyonel) [sol, üst, sağ, alt] orijinale oranla (0–1). Fotoğraflar normalde KIRPILMAZ;",
+    "       kadraj sitede CSS object-position ile ayarlanır (content.js). Sadece gereksiz kısım varsa kullanın.",
+    "Ayarda olmayan kaynak dosyalar atlanır (uyarı verilir).",
+    "Vitrin kopyası: dosya adları örnektir; kaynak/ klasörü (ham fotoğraflar) repoda yoktur."
+  ],
+
+  "portre/hero.jpg": { "ad": "hero" },
+
+  "galeri/foto-01.heic": { "ad": "galeri/galeri-01" },
+  "galeri/foto-02.heic": { "ad": "galeri/galeri-02" },
+  "galeri/foto-03.heic": { "ad": "galeri/galeri-03" },
+  "galeri/foto-04.heic": { "ad": "galeri/galeri-04" },
+  "galeri/foto-05.heic": { "ad": "galeri/galeri-05" },
+  "galeri/foto-06.heic": { "ad": "galeri/galeri-06" },
+
+  "dukkan/dis-cephe.heic": { "ad": "harita-kapak" },
+
+  "_not_serit": "Örnek: telefon ekran görüntüsünün üst/alt bantları kırpılır.",
+  "atmosfer/serit.png": { "ad": "serit", "kirp": [0.00, 0.19, 1.00, 0.81] },
+
+  "portre/portre.jpg": { "ad": "hakkimda-portre" },
+
+  "odul/odul-1.heic": { "ad": "odul-1", "kirp": [0.40, 0.40, 0.60, 0.60] },
+  "odul/odul-2.jpg":  { "ad": "odul-2", "kirp": [0.00, 0.15, 0.60, 0.43] }
+}

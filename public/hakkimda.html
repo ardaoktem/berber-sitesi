@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07080B">
+  <meta name="color-scheme" content="dark">
+
+  <!-- Paylaşım önizlemesi için başlık/açıklama burada elle yazılı (README). Alan adı: ornek-berber.example.com -->
+  <title>Hakkımda · Örnek Berber Club</title>
+  <meta name="description" content="Ahmet Yılmaz'ın hikâyesi: berberlik yolculuğu, eğitimler ve yarışma dereceleri (örnek içerik).">
+  <link rel="canonical" href="https://ornek-berber.example.com/hakkimda.html">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:site_name" content="Örnek Berber Club">
+  <meta property="og:title" content="Hakkımda · Örnek Berber Club">
+  <meta property="og:description" content="12 yaşında başlayan berberlik, eğitimler ve yarışma dereceleri.">
+  <meta property="og:url" content="https://ornek-berber.example.com/hakkimda.html">
+  <meta property="og:image" content="https://ornek-berber.example.com/assets/img/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Örnek Berber Club · Berber · Merkez / İstanbul">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+
+  <link rel="preload" href="assets/fonts/oswald-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Giriş animasyonları sadece JS çalışıyorsa devreye girer; JS yoksa içerik gizlenmez -->
+  <script>document.documentElement.classList.add("js-anim")</script>
+
+
+  <script src="content.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#hakkimda">İçeriğe geç</a>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="./" aria-label="Örnek Berber Club — ana sayfa">
+        <span class="brand-mark" aria-hidden="true">ÖB</span>
+        <span class="brand-name">Örnek Berber Club</span>
+      </a>
+
+      <!-- Masaüstü: yatay menü (menü kartından önceki tasarım). Mobilde gizli. -->
+      <nav class="nav-desktop" aria-label="Bölümler">
+        <a href="./#hakkimda">Hakkımda</a>
+        <a href="./#hizmetler">Hizmetler</a>
+        <a href="./#galeri">Galeri</a>
+        <a href="./#konum">Konum</a>
+        <a class="btn btn-sm" data-randevu href="https://example.com/randevu">Randevu Al</a>
+      </nav>
+
+      <!-- Mobil: ☰ menü kartı. Masaüstünde gizli. -->
+      <div class="header-actions">
+        <a class="btn btn-sm header-cta" data-randevu href="https://example.com/randevu">Randevu Al</a>
+        <!-- <details> sayesinde menü JS olmadan da açılır -->
+        <details class="nav-menu">
+          <summary aria-label="Menü">
+            <span class="burger" aria-hidden="true"></span>
+          </summary>
+          <nav class="nav-panel" aria-label="Menü">
+            <a href="hakkimda.html" aria-current="page">Hakkımda</a>
+            <a href="./#hizmetler">Hizmetler</a>
+            <a href="./#galeri">Galeri</a>
+            <a href="./#konum">Konum &amp; İletişim</a>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== HAKKIMDA (tamamı) =====================
+         İçerik content.js → hakkimda bölümünden gelir. -->
+    <section class="section page-top" id="hakkimda" aria-labelledby="hakkimda-title">
+      <div class="wrap about" data-render="hakkimda" data-baslik="h1">
+        <h1 id="hakkimda-title" class="section-title">Hakkımda</h1>
+        <noscript><p class="muted">Bu sayfanın içeriği için JavaScript gerekiyor. <a href="./">Ana sayfaya dön</a></p></noscript>
+      </div>
+    </section>
+
+    <!-- Sayfa sonu: randevu kutusu -->
+    <section class="section section-alt page-cta" aria-label="Randevu">
+      <div class="wrap">
+        <div class="services-cta">
+          <p class="price-all">Tüm hizmetler <strong data-bind="fiyat.tumHizmetler">700 ₺</strong></p>
+          <a class="btn btn-lg" data-randevu href="https://example.com/randevu">Randevu Al</a>
+          <a class="text-link" href="./#hizmetler">Hizmetlere bak <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="brand"><span class="brand-mark" aria-hidden="true">ÖB</span><span class="brand-name">Örnek Berber Club</span></p>
+        <p class="muted" data-bind="footer.aciklama">Şehrin merkezinde usta işi erkek kuaförü (örnek).</p>
+      </div>
+      <div>
+        <p class="eyebrow">İletişim</p>
+      <ul class="contact-tiles">
+        <li>
+          <a class="tile tile-tel" data-tel href="tel:+905000000000">
+            <span class="tile-ico"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span>
+            <span class="tile-text"><span class="tile-label">Telefon</span><span class="tile-value" data-bind="iletisim.telefonGorunen">0500 000 00 00</span></span>
+            <span class="tile-arrow" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+        </li>
+        <li>
+          <a class="tile tile-wa" data-whatsapp href="https://wa.me/905000000000">
+            <span class="tile-ico"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c.3 2 2.5 4.3 4.6 4.8l1.2-1.2 1.7.8c-.2 1-1 1.7-2 1.7-3.3 0-6.5-3.2-6.5-6.5 0-1 .7-1.8 1.7-2l.8 1.7z" class="fill"/></svg></span>
+            <span class="tile-text"><span class="tile-label">WhatsApp</span><span class="tile-value">Mesaj gönder</span></span>
+            <span class="tile-arrow" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+        </li>
+        <li>
+          <a class="tile tile-ig" data-instagram href="https://www.instagram.com/ornekberberclub/">
+            <span class="tile-ico"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" class="fill"/></svg></span>
+            <span class="tile-text"><span class="tile-label">Instagram</span><span class="tile-value" data-bind-ig-user>@ornekberberclub</span></span>
+            <span class="tile-arrow" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </a>
+        </li>
+      </ul>
+      </div>
+      <p class="footer-legal"><span>© <span data-year>2026</span> Örnek Berber Club</span><a href="kvkk.html">KVKK Aydınlatma Metni</a></p>
+      <p class="footer-credit">Tasarım &amp; geliştirme: <a href="https://ardaoktem.github.io" target="_blank" rel="noopener">Arda Öktem</a></p>
+    </div>
+  </footer>
+
+  <!-- En alttaki siyah Instagram barı -->
+  <a class="ig-bar" data-instagram href="https://www.instagram.com/ornekberberclub/">
+    <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" class="fill"/></svg>
+    <span>Bizi Instagram'dan takip edin</span>
+    <strong data-bind-ig-user>@ornekberberclub</strong>
+  </a>
+
+  <!-- Mobil sabit buton: hero butonu ekrandan çıkınca görünür (JS gerekir) -->
+  <div class="sticky-cta" hidden>
+    <a class="btn btn-lg btn-block" data-randevu href="https://example.com/randevu">Randevu Al</a>
+  </div>
+
+</body>
+</html>

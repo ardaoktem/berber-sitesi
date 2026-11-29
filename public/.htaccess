@@ -1,0 +1,3 @@
+# Apache / cPanel barındırma: bulunamayan her adres 404.html'i gösterir.
+# (Netlify, Vercel ve Cloudflare Pages kökteki 404.html'i kendiliğinden kullanır; bu dosyayı yok sayar.)
+ErrorDocument 404 /404.html

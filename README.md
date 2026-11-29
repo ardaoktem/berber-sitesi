@@ -6,13 +6,13 @@ Bir berber için hazırladığım, **mobil öncelikli** tanıtım ve randevu yö
 
 > Kod ve yapı canlı siteyle birebir aynıdır; müşterinin adı, fotoğrafları, iletişim bilgileri ve adresi örnek verilerle değiştirildi ("Örnek Berber Club", "Ahmet Yılmaz", yer tutucu görseller).
 
-**Canlı site:** [LİNK]
+**Canlı site:** [super-truffle-9457cd.netlify.app]
 
 ## Ekran görüntüleri (gerçek siteden)
 
 | Mobil — ilk ekran | Mobil — menü | Galeri | Masaüstü |
 |---|---|---|---|
-| ![Mobil hero](docs/mobil-hero.png) | ![Mobil menü](docs/mobil-menu.png) | ![Galeri](docs/galeri.png) | ![Masaüstü](docs/masaustu.png) |
+| ![Mobil hero](docs/mobil-hero.jpg) | ![Masaüstü](docs/hero.png) |
 
 ## Öne çıkanlar
 

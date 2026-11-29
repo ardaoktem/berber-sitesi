@@ -12,7 +12,7 @@ Bir berber için hazırladığım, **mobil öncelikli** tanıtım ve randevu yö
 
 | Mobil — ilk ekran | Masaüstü — ilk ekran |
 |---|---|
-| <img src="docs/mobil-hero.png" alt="Mobil ilk ekran" width="260"> | <img src="docs/masaustu-hero.png" alt="Masaüstü ilk ekran" width="560"> |
+| <img src="docs/mobil-hero.jpg" alt="Mobil ilk ekran" width="260"> | <img src="docs/hero.jpg" alt="Masaüstü ilk ekran" width="560"> |
 
 ## Öne çıkanlar
 
